@@ -1,0 +1,32 @@
+{
+  "name": "webhookcheck",
+  "version": "0.1.0",
+  "description": "Audit webhook receiver code for verification gaps: missing signatures, no replay protection, no idempotency, plaintext secrets",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "webhookcheck": "bin/webhookcheck.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "webhook",
+    "security",
+    "audit",
+    "hmac",
+    "idempotency",
+    "linter"
+  ],
+  "license": "MIT",
+  "author": "Siddharth Srivastava"
+}
